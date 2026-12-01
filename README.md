@@ -44,6 +44,9 @@ The project demonstrates the integration of this principle with independent ener
 
 The original schematic includes enclosure concepts illustrating an elongated portable housing and an external electrode assembly. An STL model was also supplied as a mechanical design artifact. The CAD model has not been dimensionally or structurally validated for this documentation.
 
+## Diagram
+![Alt text](https://github.com/VictorGranado/Portable-Cockcroft-Walton-Voltage-Multiplier/blob/09f3710d67c0453ac1d7d7b2d47652d75046d7df/diagram.webp)
+
 ## Prototype Demonstration
 
 The supplied prototype recordings document visible electrical discharge. These observations provide qualitative evidence of high-voltage generation but do not establish output voltage, current, power, stored energy, or electrical safety.
