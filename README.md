@@ -46,38 +46,6 @@ The original schematic includes enclosure concepts illustrating an elongated por
 ## Diagram
 ![Alt text](https://github.com/VictorGranado/Portable-Cockcroft-Walton-Voltage-Multiplier/blob/09f3710d67c0453ac1d7d7b2d47652d75046d7df/diagram.webp)
 
-## Prototype Demonstration
-
-The supplied prototype recordings document visible electrical discharge. These observations provide qualitative evidence of high-voltage generation but do not establish output voltage, current, power, stored energy, or electrical safety.
-
-| Validation item | Status |
-|---|---|
-| Physical prototype | Demonstrated |
-| Observable electrical discharge | Demonstrated |
-| Mechanical integration | Demonstrated |
-| Calibrated output voltage | Unverified |
-| Output current and power | Unverified |
-| Conversion efficiency | Unverified |
-| Insulation integrity and safety compliance | Unverified |
-| Long-term reliability | Unverified |
-
-## Engineering Challenges
-
-- Insulation integrity and dielectric breakdown
-- Parasitic capacitance and electrical losses
-- Mechanical packaging of electrical subsystems
-- Stored electrical energy and residual charge
-- Reliable quantitative performance characterization
-
-## Areas of Coverage
-
-- Power electronics
-- High-voltage engineering
-- Electrical system design
-- Energy storage and battery management
-- Mechanical design and CAD
-- Hardware prototyping
-- Experimental validation
 
 ## Safety and Limitations
 
@@ -85,6 +53,4 @@ This project is documented as an experimental engineering prototype, not a certi
 
 This README intentionally does not provide a reproducible construction or operating guide.
 
-## Documentation Status
 
-The project record is based on the original schematic, prototype demonstration recordings, and the supplied STL artifact. Project dates, dimensions, enclosure materials, and calibrated electrical performance remain unspecified.
