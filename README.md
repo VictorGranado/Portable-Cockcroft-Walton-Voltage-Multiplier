@@ -26,11 +26,10 @@ The original design combines rechargeable energy storage, battery management, hi
 | Energy management | Battery management system (BMS) |
 | Charging interface | Integrated charging port |
 | Control interface | Electrical activation controls |
-| Theoretical output stated in schematic | 800,000 V (800 kV) |
-| Measured output voltage | Not established |
+| Theoretical output (ideal, no load) | 800 kV |
+| Measured output voltage | estimated 360 kV (12cm)|
 | Mechanical design | Custom portable enclosure |
-| CAD format | STL |
-| Development status | Physical prototype; qualitative demonstration |
+
 
 The theoretical output is a design claim recorded in the original schematic, not a calibrated measurement or verified operating specification. Actual output depends on nonideal electrical behavior and operating conditions.
 
